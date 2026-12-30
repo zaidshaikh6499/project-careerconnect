@@ -7,8 +7,9 @@ CareerConnect is a full-stack MERN application designed to connect students with
 
 ## Live Demo
 
-- **Live Application:** Coming Soon
-- **GitHub Repository:** [CareerConnect](YOUR_GITHUB_REPOSITORY_URL)
+- **Live Application (Frontend):** https://project-one-gold-jyxw67y4y.vercel.app
+- **Backend API:** https://project-careerconnect-1-z6yk.onrender.com
+- **GitHub Repository:** [CareerConnect](https://github.com/zaidshaikh6499/project-careerconnect)
 
 ---
 
